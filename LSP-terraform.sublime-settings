@@ -10,7 +10,7 @@
     "validation.enableEnhancedValidation": true,
   },
   "command": [
-    "${storage_path}/LSP-terraform/terraform-ls",
+    "${server_path}",
     "serve"
   ],
   "selector": "source.terraform | source.terraform-vars",
